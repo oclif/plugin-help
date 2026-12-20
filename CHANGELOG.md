@@ -1,3 +1,9 @@
+## [7.0.14](https://github.com/oclif/plugin-help/compare/7.0.13...7.0.14) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([#1218](https://github.com/oclif/plugin-help/issues/1218)) ([eedbf2a](https://github.com/oclif/plugin-help/commit/eedbf2a2672a7dca4ec3c1baf711b5078547d862))
+
 ## [7.0.13](https://github.com/oclif/plugin-help/compare/7.0.12...7.0.13) (2026-12-12)
 
 ### Bug Fixes
